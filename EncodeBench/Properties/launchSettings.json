@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "EncodeBench": {
+      "commandName": "Project",
+      "commandLineArgs": "test.json"
+    }
+  }
+}
